@@ -1,0 +1,6 @@
+{
+  "name": "MedCore HMS",
+  "description": "Integrated Hospital Management System uniting patient EMR, appointments, OPD/IPD, pharmacy POS, distributor management, laboratory diagnostics, hospital billing, staff RBAC, documents, and analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
